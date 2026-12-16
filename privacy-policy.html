@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー - メルカリ取引ビュー＆CSVツール（MF仕訳帳インポート対応Ver）</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Helvetica Neue", Arial, sans-serif; line-height: 1.7; max-width: 800px; margin: 0 auto; padding: 20px 16px; color: #333; background: #fff; }
+  h1 { color: #222; border-bottom: 2px solid #e53935; padding-bottom: 10px; font-size: 1.5em; }
+  h2 { color: #444; margin-top: 30px; font-size: 1.15em; }
+  .last-updated { color: #666; font-size: 14px; margin-bottom: 30px; }
+  .note { background: #f6f7f9; border-left: 4px solid #e53935; padding: 12px 15px; margin: 24px 0; }
+</style>
+</head>
+<body>
+<h1>プライバシーポリシー</h1>
+<p class="last-updated">最終更新日: 2026年12月16日</p>
+
+<h2>メルカリ取引ビュー＆CSVツール（MF仕訳帳インポート対応Ver）</h2>
+<p>本拡張機能は、利用者がログインしているメルカリ（jp.mercari.com）の販売履歴・売上履歴の画面を読み取り、月ごとに集計して、通常の CSV と、会計ソフト（マネーフォワード クラウド会計）の仕訳帳インポート用 CSV を作るための Chrome 拡張機能です。</p>
+
+<h2>1. 扱う情報</h2>
+<ul>
+  <li><strong>販売履歴の画面に出ている情報</strong>: 商品名、商品価格、販売手数料、送料、販売利益、購入完了日、商品 ID、商品画像の URL。</li>
+  <li><strong>売上履歴の画面に出ている情報</strong>: 日付、種類、金額、残高など、画面の表に出ている項目。</li>
+  <li><strong>ブラウザ内の保存（chrome.storage.local）</strong>: 読み取った上の情報、利用者が付けた「私物」などの印、表示する年、普通預金の補助科目の設定、進み具合の表示。</li>
+  <li><strong>ダウンロードしたファイル</strong>: 利用者がボタンを押したときに作る CSV を、利用者のパソコンのダウンロードフォルダに保存します。</li>
+</ul>
+<p>ID・パスワードなどのログイン情報、氏名・住所・取引相手の情報は扱いません。ログインは利用者ご自身でメルカリの画面から行ってください。</p>
+
+<h2>2. 外部への送信</h2>
+<p><strong>本拡張機能は、いかなる情報も開発者や第三者のサーバーに送信しません。</strong></p>
+<ul>
+  <li>通信するのは、利用者がログインしているメルカリ（https://jp.mercari.com/）だけです。一覧に出す商品画像は、メルカリの画面と同じ画像の URL から表示します。</li>
+  <li>アクセス解析・広告・外部のスクリプトは使っていません。</li>
+  <li>会計ソフトにデータを送ることはしません。CSV を取り込むかどうかは利用者が決めます。</li>
+</ul>
+
+<h2>3. 権限の使い道</h2>
+<ul>
+  <li><strong>activeTab</strong>: 利用者がボタンを押したときに、開いているメルカリのタブの表を読むため。</li>
+  <li><strong>scripting</strong>: 拡張機能を入れる前から開いていたメルカリのタブにも、表を読む処理を入れるため。メルカリで押すのは「表示期間の選択」と表の「次へ」だけです。</li>
+  <li><strong>storage</strong>: 読み取った履歴と、「私物」の印・設定をブラウザ内に保存するため。</li>
+  <li><strong>downloads</strong>: 作った CSV をダウンロードフォルダに保存するため。</li>
+  <li><strong>sidePanel</strong>: 操作のボタンと進み具合をサイドパネルに表示するため。</li>
+  <li><strong>ホスト権限（https://jp.mercari.com/*）</strong>: 販売履歴・売上履歴のページを開いて表を読むため。ほかのサイトには触れません。</li>
+</ul>
+
+<h2>4. データの削除</h2>
+<ul>
+  <li>ブラウザの拡張機能の管理画面から本拡張機能を削除すると、ブラウザ内に保存した情報・印・設定はすべて消えます。</li>
+  <li>ダウンロードした CSV は、利用者がご自身で削除できます。</li>
+</ul>
+
+<h2>5. 変更</h2>
+<p>このポリシーを変えるときは、このページを更新し、最終更新日を書き換えます。</p>
+
+<h2>6. お問い合わせ</h2>
+<p>Chrome ウェブストアの本拡張機能のページにある連絡先からお問い合わせください。</p>
+
+<div class="note">本拡張機能は、株式会社メルカリとは関係のない個人の拡張機能です。メルカリの公式ツールではありません。メルカリの利用規約に従ってご利用ください。仕訳の勘定科目・税区分は一例です。</div>
+</body>
+</html>
